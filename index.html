@@ -1,0 +1,51 @@
+﻿<!DOCTYPE html>
+
+<html lang="en" xmlns="http://www.w3.org/1999/xhtml">
+<head>
+    <meta charset="utf-8" />
+    <title>Operaciones aritmeticas</title>
+</head>
+<body>
+    
+    <input type="number" id="num1" placeholder="Primer dígito">
+    <input type="number" id="num2" placeholder="Segundo dígito">
+
+    <button onclick="sumar()">Sumar</button>
+    <button onclick="restar()">Restar</button>
+    <button onclick="multiplicar()">Multiplicar</button>
+    <button onclick="dividir()">Dividir</button>
+
+    <p id="Resultado"></p>
+
+    <script>
+        function sumar() {
+            var num1 = parseFloat(document.getElementById('num1').value);
+            var num2 = parseFloat(document.getElementById('num2').value);
+            var Resultado = num1 + num2;
+            document.getElementById('Resultado').innerText = `El resultado es: ${Resultado}`;
+        }
+
+        function restar() {
+            var num1 = parseFloat(document.getElementById('num1').value);
+            var num2 = parseFloat(document.getElementById('num2').value);
+            var Resultado = num1 - num2;
+            document.getElementById('Resultado').innerText = `El resultado es: ${Resultado}`;
+        }
+
+        function multiplicar() {
+            var num1 = parseFloat(document.getElementById('num1').value);
+            var num2 = parseFloat(document.getElementById('num2').value);
+            var Resultado = num1 * num2;
+            document.getElementById('Resultado').innerText = `El resultado es: ${Resultado}`;
+        }
+        
+
+        function dividir() {
+            var num1 = parseFloat(document.getElementById('num1').value);
+            var num2 = parseFloat(document.getElementById('num2').value);
+            var Resultado = num1 / num2;
+            document.getElementById('Resultado').innerText = `El resultado es: ${Resultado}`;
+        }
+    </script>
+</body>
+</html>
